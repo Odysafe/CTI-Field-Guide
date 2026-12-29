@@ -1,0 +1,95 @@
+﻿Category,Source,Official or discovery URL,Access,Priority,Evidence status,Use and caveat
+Malware & C2,ThreatFox,https://threatfox.abuse.ch/api/,Key / export,Core,D,"Malware family, references and network indicators; observe expiry and distinguish dedicated from compromised infrastructure."
+Malware & C2,URLhaus,https://urlhaus.abuse.ch/api/,Key / export,Core,D,Malware delivery URLs and payload associations; active status matters; not a phishing feed.
+Malware & C2,MalwareBazaar,https://bazaar.abuse.ch/api/,Key / export,Core,D,Known malicious file hashes and family metadata; match digests rather than download samples.
+Malware & C2,Feodo Tracker,https://feodotracker.abuse.ch/,Public / export,Trial,C,Botnet-focused C2 observations; narrow coverage and activity varies by family.
+Malware & C2,Spamhaus BCL,https://www.spamhaus.com/,Commercial / terms,Trial,C,Dedicated botnet controllers; validate licensed scope and current activity.
+Malware & C2,SSLBL,https://sslbl.abuse.ch/,Public / export,Trial,C,TLS-related indicators; inspect collection date and certificate context.
+Malware & C2,C2IntelFeeds,https://github.com/drb-ra/C2IntelFeeds,GitHub / feeds,Trial,D,Scan-derived C2 classification; confirmed and unverified datasets differ; legitimate testing is possible.
+Malware & C2,ThreatView,https://threatview.io/feeds/,Public feeds,Trial,C,Specialist lists and C2 hunting; verify original evidence and timestamps.
+Malware & C2,offensive.agency,https://www.offensive.agency/api,Public API,Context,D,Exposed offensive-agent infrastructure; exposure is not evidence of an attack. Use only for defensive enrichment.
+Malware & C2,Malpedia,https://malpedia.caad.fkie.fraunhofer.de/,Web / access varies,Context,C,Malware taxonomy and family research; contextual knowledge rather than an active IOC list.
+Malware & C2,ANY.RUN,https://any.run/,Web / API varies,Context,C,Sandbox-derived observables; separate malicious behavior from incidental network traffic.
+Malware & C2,LOLDrivers,https://www.loldrivers.io/,Public JSON,Trial,C,Known vulnerable or malicious drivers; a vulnerable driver is not inherently an incident.
+Phishing & DNS,CERT Polska,https://hole.cert.pl/,Public export,Core,C,Institutional phishing domain list; assess shared services and removal policy.
+Phishing & DNS,PhishTank,https://phishtank.org/,Export / key varies,Core,C,Community-verified phishing URLs; URL status and update latency matter.
+Phishing & DNS,OpenPhish,https://openphish.com/,Public / paid tiers,Core,C,Phishing-specific URLs; compare community and commercial freshness separately.
+Phishing & DNS,Phishunt,https://github.com/0xDanielLopez/phishunt-feed,Public GitHub / API,Trial,D,Hourly pipeline and contextual phishing detections; upstream overlap prevents independent corroboration.
+Phishing & DNS,Validin phish feed,https://github.com/MikhailKasimov/validin-phish-feed,Public GitHub,Trial,D,Reference-backed domains; independently verify age and false-positive handling.
+Phishing & DNS,Phishing.Database,https://github.com/Phishing-Database/Phishing.Database,Public GitHub,Trial,D,Broad phishing lists with status checks; reachability is not proof of maliciousness.
+Phishing & DNS,Phishing Army,https://phishing.army/,Public export,Trial,C,Aggregates phishing sources; deduplicate upstream dependencies.
+Phishing & DNS,Infoblox,https://github.com/infobloxopen/threat-intelligence,Public GitHub,Core,D,Research-based DNS infrastructure indicators; distinguish suspicious and malicious labels.
+Phishing & DNS,Infostealers.com,https://www.infostealers.com/,Web / terms vary,Watch,C,Specialist reporting on credential theft; verify feed availability and provenance.
+Phishing & DNS,PhishStats,https://phishstats.info/,API / terms vary,Watch,C,Potential complementary phishing observations; test freshness before use.
+Campaigns & APT,ESET Malware IOC,https://github.com/eset/malware-ioc,Public GitHub,Core,D,"Report-linked artifacts; excellent retrospective context, variable publication cadence."
+Campaigns & APT,Volexity,https://github.com/volexity/threat-intel,Public GitHub,Core,D,Artifacts from targeted intrusion research; preserve report dates.
+Campaigns & APT,Unit 42,https://github.com/PaloAltoNetworks/Unit42-Threat-Intelligence-Article-Information,Public GitHub,Core,D,Research-linked indicators and supporting evidence; use per-campaign relevance.
+Campaigns & APT,Cisco Talos IOCs,https://github.com/Cisco-Talos/IOCs,Public GitHub,Trial,D,"Public research artifacts, not the full commercial Talos dataset."
+Campaigns & APT,HvS Consulting,https://github.com/hvs-consulting/ioc_signatures,Public GitHub,Trial,D,Incident-response context and signatures; distinguish file artifacts from rules.
+Campaigns & APT,Citizen Lab,https://github.com/citizenlab/malware-indicators,Public GitHub,Trial,D,Targeted surveillance research; specialised audience and historical use.
+Campaigns & APT,TargetedThreats,https://github.com/botherder/targetedthreats,Public GitHub,Trial,D,Civil society targeting; preserve original attribution and sensitivity.
+Campaigns & APT,DomainTools Malware and Scams,https://github.com/DomainTools-Investigations/Malware-and-Scams,Public GitHub,Trial,D,Infrastructure research; distinguish current malicious endpoints from related domains.
+Campaigns & APT,DomainTools Nation State Threats,https://github.com/DomainTools-Investigations/Nation-State-Threats,Public GitHub,Trial,D,Nation-state infrastructure research; campaign dates matter.
+Campaigns & APT,APTTrail,https://github.com/trilwu/apttrail,Public GitHub,Watch,D,Actor and report relationships; validate attribution and recency.
+Campaigns & APT,APTNotes,https://github.com/aptnotes/data,Public GitHub,Context,D,"Historical research index, not an active matching feed."
+Campaigns & APT,Google Threat Intelligence,https://cloud.google.com/security/products/threat-intelligence,Commercial,Trial,C,Research and enrichment; assess contract scope and measurable incremental value.
+Campaigns & APT,Microsoft Threat Intelligence,https://www.microsoft.com/en-us/security/security-insider,Reports / commercial,Context,C,Campaign and actor reporting; distinguish public reports from licensed products.
+IP reputation & enrichment,GreyNoise,https://www.greynoise.io/,API / tiers,Core,C,Classifies Internet scanning and noise; enrichment rather than proof of compromise.
+IP reputation & enrichment,CrowdSec CTI,https://www.crowdsec.net/ip-reputation,API / tiers,Trial,C,Observed attack behaviors; account for dynamic addresses and sensor bias.
+IP reputation & enrichment,Spamhaus DROP,https://www.spamhaus.org/,Public / terms,Trial,C,High-risk network ranges; broad CIDRs need contextual handling.
+IP reputation & enrichment,SANS ISC / DShield,https://isc.sans.edu/data/threatfeed.html,Public / API,Trial,C,Sensor-derived attack observations; network scope and recency matter.
+IP reputation & enrichment,Shadowserver,https://www.shadowserver.org/,Reports / eligibility,Context,C,Exposure and infection reporting; not a universal malicious-IP download.
+IP reputation & enrichment,AbuseIPDB,https://www.abuseipdb.com/,Key / tiers,Context,C,Community IP reputation; confidence is not a calibrated probability.
+IP reputation & enrichment,blocklist.de,https://www.blocklist.de/,Public export,Trial,C,Observed inbound abuse; short-lived triage signals.
+IP reputation & enrichment,IPsum,https://github.com/stamparm/ipsum,Public GitHub,Trial,C,Counts list appearances; duplicates are not independent confirmations.
+IP reputation & enrichment,FireHOL,https://github.com/firehol/blocklist-ipsets,Public GitHub,Context,C,Catalogue of lists; validate each upstream rather than import indiscriminately.
+IP reputation & enrichment,CINS Army,https://cinsscore.com/,Public / terms vary,Watch,C,Reputation list; measure current signal quality locally.
+IP reputation & enrichment,OpenDBL,https://opendbl.net/,Public / terms vary,Watch,C,Aggregation candidate; inspect upstream provenance and duplication.
+IP reputation & enrichment,Emerging Threats,https://rules.emergingthreats.net/,Public / commercial,Trial,C,Network indicators and signatures; IP lists differ from IDS rules.
+IP reputation & enrichment,RIPEstat,https://stat.ripe.net/,Public API,Context,C,ASN and allocation context; ownership alone does not establish maliciousness.
+IP reputation & enrichment,urlscan.io,https://urlscan.io/,Search API / tiers,Context,D,Page and redirect investigation; search existing scans without submitting private URLs.
+Ransomware & strategic,Ransomware.live,https://ransomware.live/,API / key,Context,I,Group activity and claimed victims; legacy API rate limits documented in OpenCTI issue #6911.
+Ransomware & strategic,RansomLook,https://www.ransomlook.io/,API / web,Context,C,"Actor profiles, claims and ransom-note context; never treat a victim as malicious."
+Ransomware & strategic,RansomFeed,https://ransomfeed.it/,Web / feeds,Watch,C,Additional ransomware claim monitoring; verify source and duplicates.
+Ransomware & strategic,FalconFeeds,https://falconfeeds.io/,Web / paid tiers,Watch,C,Cybercrime monitoring; evaluate reliability and access terms.
+Ransomware & strategic,ThreatCluster dark web,https://threatcluster.io/feeds,Public / key varies,Context,D,Claim monitoring with contextual feeds; claims are not verified breaches.
+Aggregation,CIRCL OSINT,https://www.circl.lu/doc/misp/feed-osint/,MISP feed,Core,D,Public reports packaged with context; distinguish primary evidence from copies.
+Aggregation,Botvrij,https://www.botvrij.eu/data/feed-osint/,MISP feed,Trial,C,Additional report-based coverage; measure unique yield.
+Aggregation,Wazuh CTI,https://cti.wazuh.com/,Open / professional,Trial,C,Aggregated CTI and detection content; check export rights and platform-independent use.
+Aggregation,ThreatCluster,https://threatcluster.io/formats,Public / key tiers,Trial,D,Rolling report-derived IOC feed with confidence and sources; vendor validation needs local testing.
+Aggregation,TweetFeed,https://tweetfeed.live/,Public / API,Trial,C,"Community researcher posts; rapid discovery, variable verification."
+Aggregation,AlienVault OTX,https://otx.alienvault.com/,Account / API,Trial,C,Large community of pulses; assess contributors individually.
+Aggregation,Pulsedive,https://pulsedive.com/,API / tiers,Context,C,Indicator enrichment; distinguish source facts and inferred risk.
+Aggregation,CyberBriefing IOC API,https://github.com/sroberts/awesome-iocs,API key,Watch,D,"Unified interface to existing public sources; catalogue link, verify original service and incremental value."
+Aggregation,CriticalPathSecurity,https://github.com/CriticalPathSecurity/Public-Intelligence-Feeds,Public GitHub,Watch,C,Normalized feeds; verify maintenance and upstream rights.
+Aggregation,DigitalSide,https://osint.digitalside.it/,Public / terms vary,Watch,C,OSINT malware artifacts; verify current feed activity.
+Aggregation,MISP Default Feeds,https://www.misp-project.org/feeds/,Catalogue,Context,C,"Source discovery, not a quality endorsement of every entry."
+Supply chain & exposure,OpenSSF Malicious Packages,https://github.com/ossf/malicious-packages,Public GitHub,Core,C,"Malicious package records; match ecosystem and version, not names alone."
+Supply chain & exposure,Extuno,https://extuno.com/,Web / JSON per catalogue,Watch,D,Cross-ecosystem malicious package aggregation; verify provenance and WordPress coverage.
+Supply chain & exposure,OSV,https://osv.dev/,Public API,Core,C,"Version-aware vulnerability intelligence, not proof of compromise."
+Supply chain & exposure,GitHub Advisory Database,https://github.com/github/advisory-database,Public GitHub / API,Core,C,Software advisories and affected versions; deduplicate OSV overlap.
+Supply chain & exposure,Patchstack,https://patchstack.com/,API / tiers,Core,C,WordPress plugin and theme vulnerability intelligence; requires component inventory.
+Supply chain & exposure,Wordfence Intelligence,https://www.wordfence.com/threat-intel/,Web / API,Core,C,WordPress-specific vulnerability records and research; exposure differs from exploitation.
+Supply chain & exposure,WPScan,https://wpscan.com/,API / tiers,Trial,C,WordPress vulnerability inventory enrichment; confirm licensing.
+Supply chain & exposure,Socket,https://socket.dev/,API / tiers,Trial,C,Package risk and dependency analysis; risk label alone is not malware proof.
+Supply chain & exposure,CISA KEV,https://www.cisa.gov/known-exploited-vulnerabilities-catalog,Public export,Core,C,"Known exploited vulnerabilities; prioritizes remediation, not local compromise evidence."
+Supply chain & exposure,FIRST EPSS,https://www.first.org/epss/,Public API / CSV,Core,C,"Estimated exploitation probability, not IOC confidence or asset severity."
+Supply chain & exposure,VulnCheck,https://vulncheck.com/,API / tiers,Trial,C,Exploit intelligence; validate dataset scope and dates.
+Supply chain & exposure,CERT-FR,https://www.cert.ssi.gouv.fr/,Public advisories,Context,C,Institutional alerts relevant to French organizations; reports require contextual reading.
+Supply chain & exposure,NVD / CVE,https://nvd.nist.gov/,Public API,Context,C,Vulnerability identifiers and metadata; not attack sightings.
+Detection content,SigmaHQ,https://github.com/SigmaHQ/sigma,GitHub,Core,C,Portable detection logic; field mapping and backend compatibility require testing.
+Detection content,Neo23x0 Signature Base,https://github.com/Neo23x0/signature-base,GitHub,Core,D,IOCs and YARA rules; distinguish exact matches from signatures and respect licenses.
+Detection content,Elastic Protections Artifacts,https://github.com/elastic/protections-artifacts,GitHub,Trial,D,Endpoint behavior and YARA content; requires compatible runtime and telemetry.
+Detection content,ReversingLabs YARA,https://github.com/reversinglabs/reversinglabs-yara-rules,GitHub,Trial,D,Malware detection rules; test against representative benign files.
+Detection content,Trellix ATR,https://github.com/advanced-threat-research/Yara-Rules,GitHub,Watch,D,Research-associated signatures; check rule age and maintenance.
+Detection content,InQuest YARA,https://github.com/InQuest/yara-rules,GitHub,Trial,D,Hunting signatures; do not assume production false-positive guarantees.
+Detection content,Intezer YARA,https://github.com/intezer/yara-rules,GitHub,Watch,D,Malware research signatures; verify current maintenance.
+Detection content,YARA Rules community,https://github.com/Yara-Rules/rules,GitHub,Watch,D,Broad community collection; review individual rule quality.
+Detection content,x64dbg yarasigs,https://github.com/x64dbg/yarasigs,GitHub,Context,D,"Packer/compiler fingerprints for analysis, not standalone proof of malware."
+Detection content,Snort,https://www.snort.org/downloads,Public / paid tiers,Trial,C,Network detection rules; require packet visibility and a compatible IDS.
+Detection content,ThreatDefence agentic detections,https://github.com/ThreatDefence/agentic-attack-detections,Candidate GitHub,Watch,C,Emerging detection-content lead; independently verify availability and rules before adopting.
+False-positive control,MISP Warninglists,https://github.com/MISP/misp-warninglists,Public GitHub,Core,C,Known shared and benign infrastructure; enrich rather than automatically suppress.
+False-positive control,Tranco,https://tranco-list.eu/,Public export,Context,C,Domain popularity context; popular websites can be compromised.
+False-positive control,Tor exit list,https://check.torproject.org/torbulkexitlist,Public export,Context,C,"Network classification, not a malicious-IP list."
+False-positive control,LOTS Project,https://lots-project.com/,Public catalogue,Context,C,Legitimate services abused by attackers; useful for contextual detection.
+False-positive control,ONYPHE,https://www.onyphe.io/,API / tiers,Context,C,Internet exposure context; exposure does not establish an incident.
